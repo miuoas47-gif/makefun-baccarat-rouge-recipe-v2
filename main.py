@@ -12,9 +12,9 @@ import os
 
 RECIPE = """Baccarat Rouge 540, at home \u2014 inspired-by EDP, 10 ml
 
-Shop at Perfumer's Apprentice or Pell Wall: absolutes, ambroxan crystals, perfumer's alcohol, a 10 ml amber spray bottle. Use 10% dilutions in alcohol for everything except ambergris tincture (3%).
+Shop at Perfumer's Apprentice or Pell Wall: absolutes, ambroxan crystals, perfumer's alcohol, a 10 ml amber spray bottle. Use 10% dilutions in alcohol for everything except ambergris tincture (3%). Warm alcohol gently to dissolve ambroxan crystals.
 
-Concentrate, 100 drops \u2248 5 ml \u2014 base first, then heart, top last, swirling after each: fir balsam 12, cedarwood Virginia 12, ethyl maltol 12, oakmoss 4; amberwood 18, ambroxan 24, ambergris 4; jasmine 10, saffron 4.
+Concentrate, 100 drops \u2248 5 ml \u2014 base first, then heart, top last, swirl after each: fir balsam 12, cedarwood Virginia 12, ethyl maltol 12, oakmoss 4; amberwood 18, ambroxan 24, ambergris 4; jasmine 10, saffron 4.
 
 Dilute 2 ml concentrate (40 drops) with 8 ml perfumer's alcohol: 10 ml at 20%, EDP strength.
 
